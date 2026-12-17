@@ -1,0 +1,5 @@
+*.png binary
+*.ktx binary
+*.3 binary
+*.json text
+*.md text
